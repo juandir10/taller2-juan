@@ -22,8 +22,8 @@ def calcular_promedio(matriz:list)->float:
                 contador+=1
             j+=1
         i+=1
-    promedio=round(suma/contador,2) 
-    return promedio
+    promedio_final=round(suma/contador,2) 
+    return promedio_final
 print(calcular_promedio(matriz))
 
 def calcular_promedio_fila(matriz:list, fila:int)->float:
@@ -101,10 +101,4 @@ def fila_de_valores_en_0(matriz:list)->bool:
 
 print(fila_de_valores_en_0(matriz))
 
-
-
-            
-
-            
-                
-                
+print('Linea nueva para Taller 2')
