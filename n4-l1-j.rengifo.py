@@ -75,8 +75,8 @@ def calcular_la_diagonal(matriz:list)->float:
         j+=1
         f+=1
         i+=1
-    promedio=round(suma/contador,2)
-    return promedio 
+    promedio_editado=round(suma/contador,2)
+    return promedio_editado
 print(calcular_la_diagonal(matriz))
 
 
@@ -104,3 +104,6 @@ print(fila_de_valores_en_0(matriz))
 print('Linea nueva para Taller 2')
 
 print('Nueva linea de código para la parte de branch')
+
+print('Cambio despues de publicar en github')
+
