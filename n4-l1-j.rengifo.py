@@ -95,10 +95,12 @@ def fila_de_valores_en_0(matriz:list)->bool:
             contador+=1
             j+=1
         if suma/contador==0:
-            todos_son_0=True
+            todos_son_0_final=True
         i+=1
-    return todos_son_0
+    return todos_son_0_final
 
 print(fila_de_valores_en_0(matriz))
 
 print('Linea nueva para Taller 2')
+
+print('Nueva linea de código para la parte de branch')
